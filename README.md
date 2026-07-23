@@ -1,5 +1,5 @@
 
-<img src="photos/profile-banner.png">
+
 
 <!--About section-->
 ![Header](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=3178C6&width=600&lines=About+me+!&repeat=false)
